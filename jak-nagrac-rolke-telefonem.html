@@ -85,6 +85,10 @@ a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3
 .art figure{margin:28px 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#0D1230}
 .art figure img{display:block;width:100%;height:auto}
 .art figcaption{font-size:13px;color:var(--muted);padding:10px 14px}
+.gridf div{display:grid;gap:6px;grid-template-columns:repeat(2,1fr);padding:6px 6px 0}.gridf.c3 div{grid-template-columns:repeat(3,1fr)}
+@media(min-width:700px){.gridf div{grid-template-columns:repeat(3,1fr)}}
+.gridf img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;height:auto}.gridf.c3 img{aspect-ratio:9/16}
+.art h3{font:700 19px 'Space Grotesk',sans-serif;margin:22px 0 6px;color:var(--ink)}
 .art .box{border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04);padding:18px 20px;margin:24px 0}
 .art .box p:last-child{margin:0}
 .posts{display:grid;gap:14px;margin:30px 0 0}
