@@ -64,7 +64,12 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:14px;text-align:center}
 a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3EE;outline-offset:3px;border-radius:8px}
 
 @media(min-width:1400px){.wrap{max-width:1320px}}
-.nb{display:none}@media(min-width:520px){.nb{display:inline-block}}
+.nb{display:none}@media(min-width:640px){.nb{display:inline-block}}
+.mnu{position:relative}.mnu summary{list-style:none;cursor:pointer;display:inline-block}.mnu summary::-webkit-details-marker{display:none}
+.mnu>div{position:absolute;right:0;top:calc(100% + 10px);min-width:210px;display:grid;padding:8px;border-radius:18px;background:#0D1230;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.6);z-index:20}
+.mnu>div a{padding:12px 14px;border-radius:12px;text-decoration:none;font-weight:600}.mnu>div a:active,.mnu>div a:hover{background:rgba(255,255,255,.08)}
+@media(min-width:640px){.mnu{display:none}}
+
 .art{max-width:760px;margin:0 auto}
 .art header{padding-top:34px}
 .art h1{font-size:clamp(34px,8vw,56px)}
@@ -103,7 +108,7 @@ a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3
 </head>
 <body>
 <div class="bg" aria-hidden="true"><i></i><i></i></div>
-<nav><div class="wrap"><a class="logo" href="/"><img src="logo-s.webp" alt="" width="49" height="34"><span>chaber<b>media</b></span></a><div class="navr"><a class="navcta nb" href="/cennik.html">Cennik</a><a class="navcta" href="/blog.html">Blog</a><a class="navcta p" href="/#kontakt">Kontakt</a></div></div></nav>
+<nav><div class="wrap"><a class="logo" href="/"><img src="logo-s.webp" alt="" width="49" height="34"><span>chaber<b>media</b></span></a><div class="navr"><a class="navcta nb" href="/galeria.html">Galeria</a><a class="navcta nb" href="/cennik.html">Cennik</a><a class="navcta nb" href="/blog.html">Blog</a><a class="navcta p" href="/#kontakt">Kontakt</a><details class="mnu"><summary class="navcta" aria-label="Menu">Menu</summary><div><a href="/">Start</a><a href="/galeria.html">Galeria</a><a href="/cennik.html">Cennik</a><a href="/zdjecia-produktowe-warszawa.html">Zdjęcia produktowe</a><a href="/blog.html">Blog</a><a href="/#kontakt">Kontakt</a></div></details></div></div></nav>
 <main class="wrap">
 <header><div class="kick">Blog</div><h1>AI, reklama i <em>social media</em></h1><p class="lead">Praktyczne teksty o AI, rolkach i prowadzeniu profili. Część to ogólne poradniki dla każdego, część jest dla firm, które myślą o współpracy.</p></header>
 <section class="bsec" id="poradnik"><div class="kick">Poradnik</div><h2>Dla każdego</h2><p class="lead">Jak rozpoznawać treści AI, pisać prompty i nagrywać lepsze rolki.</p><div class="posts"><a href="/jak-rozpoznac-ai.html"><img src="img/street-2-720.webp" srcset="img/street-2-480.webp 480w, img/street-2-720.webp 720w" sizes="(max-width: 800px) 92vw, 420px" width="720" height="900" alt="" loading="lazy" decoding="async"><div><b>Jak rozpoznać zdjęcie lub film wygenerowany przez AI</b><small>Praktyczna lista rzeczy, na które warto spojrzeć, żeby rozpoznać obraz lub wideo wygenerowane przez AI. Plus co zrobić, gdy nie masz pewności.</small></div></a><a href="/jak-pisac-prompty-do-zdjec.html"><img src="img/zima-3-720.webp" srcset="img/zima-3-480.webp 480w, img/zima-3-720.webp 720w" sizes="(max-width: 800px) 92vw, 420px" width="720" height="900" alt="" loading="lazy" decoding="async"><div><b>Jak napisać prompt do zdjęcia w AI: prosty schemat</b><small>Prosty schemat pisania promptów do generatorów obrazów: temat, sceneria, światło, kadr i styl. Z przykładami i najczęstszymi błędami.</small></div></a><a href="/jak-nagrac-rolke-telefonem.html"><img src="img/rolka-720.webp" srcset="img/rolka-480.webp 480w, img/rolka-720.webp 720w" sizes="(max-width: 800px) 92vw, 420px" width="720" height="900" alt="" loading="lazy" decoding="async"><div><b>Jak nagrać dobrą rolkę telefonem: 7 zasad</b><small>Siedem prostych zasad nagrywania rolek telefonem: światło, dźwięk, stabilizacja, pierwsze sekundy, napisy i montaż. Bez drogiego sprzętu.</small></div></a></div></section>

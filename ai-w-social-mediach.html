@@ -64,7 +64,12 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:14px;text-align:center}
 a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3EE;outline-offset:3px;border-radius:8px}
 
 @media(min-width:1400px){.wrap{max-width:1320px}}
-.nb{display:none}@media(min-width:520px){.nb{display:inline-block}}
+.nb{display:none}@media(min-width:640px){.nb{display:inline-block}}
+.mnu{position:relative}.mnu summary{list-style:none;cursor:pointer;display:inline-block}.mnu summary::-webkit-details-marker{display:none}
+.mnu>div{position:absolute;right:0;top:calc(100% + 10px);min-width:210px;display:grid;padding:8px;border-radius:18px;background:#0D1230;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.6);z-index:20}
+.mnu>div a{padding:12px 14px;border-radius:12px;text-decoration:none;font-weight:600}.mnu>div a:active,.mnu>div a:hover{background:rgba(255,255,255,.08)}
+@media(min-width:640px){.mnu{display:none}}
+
 .art{max-width:760px;margin:0 auto}
 .art header{padding-top:34px}
 .art h1{font-size:clamp(34px,8vw,56px)}
@@ -103,7 +108,7 @@ a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3
 </head>
 <body>
 <div class="bg" aria-hidden="true"><i></i><i></i></div>
-<nav><div class="wrap"><a class="logo" href="/"><img src="logo-s.webp" alt="" width="49" height="34"><span>chaber<b>media</b></span></a><div class="navr"><a class="navcta nb" href="/cennik.html">Cennik</a><a class="navcta" href="/blog.html">Blog</a><a class="navcta p" href="/#kontakt">Kontakt</a></div></div></nav>
+<nav><div class="wrap"><a class="logo" href="/"><img src="logo-s.webp" alt="" width="49" height="34"><span>chaber<b>media</b></span></a><div class="navr"><a class="navcta nb" href="/galeria.html">Galeria</a><a class="navcta nb" href="/cennik.html">Cennik</a><a class="navcta nb" href="/blog.html">Blog</a><a class="navcta p" href="/#kontakt">Kontakt</a><details class="mnu"><summary class="navcta" aria-label="Menu">Menu</summary><div><a href="/">Start</a><a href="/galeria.html">Galeria</a><a href="/cennik.html">Cennik</a><a href="/zdjecia-produktowe-warszawa.html">Zdjęcia produktowe</a><a href="/blog.html">Blog</a><a href="/#kontakt">Kontakt</a></div></details></div></div></nav>
 <main class="wrap">
 <article class="art">
 <header><div class="kick">Dla firm</div><h1>AI w social mediach małej firmy: 5 zastosowań, które mają sens</h1><p class="lead">AI nie poprowadzi profilu za Ciebie, ale potrafi zdjąć z głowy sporo powtarzalnej pracy. Oto pięć zastosowań, z których korzystam na co dzień, i trzy rzeczy, których bym mu nie oddał.</p><p class="by">Mateusz „Chaber” Bednarczyk · 28 listopada 2026</p></header>
