@@ -188,13 +188,29 @@ a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3
 .faq summary::after{content:"+";flex:none;font-size:24px;line-height:1;color:#9FB0FF;transition:transform .25s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq p{margin:0;padding:0 0 18px;color:var(--muted)}
+.posts{display:grid;gap:12px}
+@media(min-width:900px){.posts{grid-template-columns:repeat(3,1fr)}}
+.posts a{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:150px;padding:22px;border-radius:22px;text-decoration:none;border:1px solid var(--line);background:#0D1230;transition:transform .25s,border-color .25s}
+.posts a:hover{transform:translateY(-3px);border-color:rgba(159,176,255,.5)}
+.posts b{font:700 21px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.01em}
+.posts small{color:#9FB0FF;font-weight:600;font-size:14px}
+.cform{display:grid;gap:12px;max-width:460px;margin:28px auto 0;text-align:left}
+.cform .ft{margin:0 0 2px;text-align:center;color:var(--muted);font-size:15px}
+.cform label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#C5CCEB}
+.cform input,.cform textarea{width:100%;font:400 16px Inter,sans-serif;color:var(--ink);background:rgba(5,7,15,.55);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:13px 14px;resize:vertical}
+.cform input:focus,.cform textarea:focus{outline:2px solid #22D3EE;outline-offset:1px;border-color:transparent}
+.cform button{justify-content:center;cursor:pointer;font:600 17px Inter,sans-serif;color:var(--ink)}
+.cform small{color:var(--muted);font-size:12.5px;text-align:center}
+@media(min-width:900px){.cform{max-width:720px;grid-template-columns:1fr 1fr}.cform .ft,.cform .w,.cform button,.cform small{grid-column:1/-1}}
+.navb{display:none}@media(min-width:560px){.navb{display:inline-block}}
+footer a{color:inherit}
 </style>
 </head>
 <body>
 <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="progress" aria-hidden="true"></div>
 
-<nav><div class="wrap"><a class="logo" href="/"><img src="logo-s.webp" alt="" width="49" height="34"><span>chaber<b>media</b></span></a><span class="navr"><a class="navcta" href="/galeria.html">Galeria</a><a class="navcta" href="#kontakt">Kontakt</a></span></div></nav>
+<nav><div class="wrap"><a class="logo" href="/"><img src="logo-s.webp" alt="" width="49" height="34"><span>chaber<b>media</b></span></a><span class="navr"><a class="navcta" href="/galeria.html">Galeria</a><a class="navcta navb" href="/blog.html">Blog</a><a class="navcta" href="#kontakt">Kontakt</a></span></div></nav>
 
 <main class="wrap">
 <header class="hero">
@@ -264,6 +280,13 @@ a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3
  </div>
 </section>
 
+<section id="blog">
+ <div class="kick rv">Blog</div>
+ <h2 class="rv">AI w reklamie i social mediach</h2>
+ <div class="posts rv"><a href="/ai-w-reklamie.html"><b>AI w reklamie: co wygenerować, a co nagrać kamerą</b><small>Czytaj →</small></a><a href="/zdjecia-produktowe-ai.html"><b>Zdjęcia produktowe z AI: jak to działa krok po kroku</b><small>Czytaj →</small></a><a href="/ai-w-social-mediach.html"><b>AI w social mediach małej firmy: 5 zastosowań, które mają sens</b><small>Czytaj →</small></a></div>
+ <p class="rv" style="margin:18px 0 0"><a class="btn" href="/blog.html">Wszystkie teksty →</a></p>
+</section>
+
 <section id="pytania">
  <div class="kick rv">Pytania</div>
  <h2 class="rv">Częste pytania</h2>
@@ -286,9 +309,22 @@ a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid #22D3
   <a href="tel:+48573420579">573 420 579 <small>Zadzwoń →</small></a>
   <a href="mailto:kontakt@chabermedia.pl">kontakt@chabermedia.pl <small>Napisz →</small></a>
  </div>
+ <form class="cform" action="https://formsubmit.co/kontakt@chabermedia.pl" method="POST">
+  <p class="ft">Albo zostaw wiadomość, odezwę się</p>
+  <input type="hidden" name="_subject" value="Nowe zapytanie ze strony chabermedia.pl">
+  <input type="hidden" name="_next" value="https://chabermedia.pl/dziekuje.html">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+  <label>Imię<input type="text" name="Imię" autocomplete="given-name" required maxlength="80"></label>
+  <label>E-mail lub telefon<input type="text" name="Kontakt" autocomplete="email" required maxlength="120"></label>
+  <label class="w">Czego potrzebujesz?<textarea name="Wiadomość" rows="4" required maxlength="3000"></textarea></label>
+  <button class="btn p" type="submit">Wyślij wiadomość →</button>
+  <small>Podane dane wykorzystam tylko do odpowiedzi na tę wiadomość. Formularz wysyła ją na mój e-mail przez usługę FormSubmit.</small>
+ </form>
 </section>
 </main>
-<footer><img class="flogo" src="logo.webp" alt="Logo Chaber Media" width="77" height="54">© Chaber Media · Mateusz Bednarczyk · Warszawa</footer>
+<footer><img class="flogo" src="logo.webp" alt="Logo Chaber Media" width="77" height="54">© Chaber Media · Mateusz Bednarczyk · Warszawa<br><a href="/galeria.html">Galeria</a> · <a href="/blog.html">Blog</a> · <a href="#kontakt">Kontakt</a></footer>
 
 <script>
 document.documentElement.classList.add('js');
